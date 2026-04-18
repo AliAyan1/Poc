@@ -1,14 +1,13 @@
 export const demoNav = [
-  { href: "/dashboard", label: "Dashboard", shortLabel: "Home" },
-  { href: "/shipments", label: "Shipments", shortLabel: "Moves" },
-  { href: "/suppliers", label: "Suppliers", shortLabel: "Vendors" },
-  { href: "/inbox", label: "Inbox", shortLabel: "Email" },
-  { href: "/insights", label: "AI Insights", shortLabel: "AI" },
+  { href: "/run", label: "Run Timeline", shortLabel: "Run" },
+  { href: "/hub", label: "Comms Hub", shortLabel: "Hub" },
+  { href: "/risks", label: "Risks & Alerts", shortLabel: "Risks" },
+  { href: "/copilot", label: "AI Copilot", shortLabel: "AI" },
 ] as const;
 
 export function shipmentStatusClass(status: string) {
   const classes: Record<string, string> = {
-    "At sea": "bg-cyan-500/20 text-cyan-100 ring-cyan-500/30",
+    "At sea": "bg-sky-500/15 text-sky-100 ring-sky-500/30",
     "In transit": "bg-indigo-500/20 text-indigo-100 ring-indigo-500/30",
     Transship: "bg-violet-500/20 text-violet-100 ring-violet-500/30",
     Customs: "bg-rose-500/20 text-rose-100 ring-rose-500/30",
